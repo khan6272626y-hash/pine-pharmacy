@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #333;
+        padding: 15px 20px;
+    }
+    .logo{
+        font-size: 20px;
+        color: white;
+    }
+    .menu{
+    list-style: none;
+    display: flex;
+    }
+    .menu li{
+        margin-left: 40px;
+    }
+    .menu a{
+        color: white;
+        text-decoration: none;
+    }
+
+    .menu-icon{
+        display: none;
+        font-size: 26px;
+        cursor: pointer;
+    }
+    #menu-toggle{
+        display: none;
+    }
+    @media (max-width:768px) {
+        .menu{
+            position: absolute;
+            top: 60px;
+            left: 0px;
+            width: 100%;
+            background:#333;
+            display: none;
+            text-align: center;
+            flex-direction: column;
+        }
+        .menu li{
+            margin: 15px 0;
+        }
+        .menu-icon{
+            display: block;
+        }
+        #menu-toggle:checked +.menu-icon +.menu{
+            display: flex;
+        }
+    }
+</style>
+<body>
+    <header>
+
+        <nav class="navbar">
+            <div class="logo">Amjad Khan</div>
+            <input type="checkbox" id="menu-toogle">
+            <label for="menu-toogle" class="menu-icon">☰</label>
+            <ul class="menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>

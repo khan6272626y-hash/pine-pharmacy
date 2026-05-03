@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style1.css">
+<link rel="stylesheet" href="mediaqueries1.css">
+<style>
+    .container7 {
+        max-height: 12rem;
+        width: 100%;
+        background-color: #F2F2F2;
+    }
+
+    .container7 h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 30px;
+        color: #333333ee;
+    }
+
+    .container7 p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: rgba(0, 0, 0, 0.644);
+    }
+
+    .sidebar-babyhealth {
+        height: 50vh;
+        width: 30%;
+        min-width: 200px;
+        background-color: #FFFFFF;
+    }
+
+    .searchsidebar {
+        display: flex;
+        transform: translateX(15%) translateY(100%);
+        padding: 10px 20px;
+        border-radius: 35px;
+        background-color: #EEEEEC;
+        border: 2px solid #F2F2F2;
+        font-size: 15px;
+    }
+
+    .product-categories {
+        transform: translateX(10%) translateY(250%);
+    }
+
+    .items-babyhealth {
+        transform: translateX(10%) translateY(90%);
+        justify-content: space-around;
+        text-decoration: none;
+    }
+
+    .items-babyhealth ul {
+        list-style: none;
+    }
+
+    .items-babyhealth a {
+        text-decoration: none;
+        list-style: none;
+        color: black;
+        justify-content: space-between;
+
+    }
+
+    .items-babyhealth .span1 {
+        margin-left: 81px;
+    }
+
+    .items-babyhealth .span2 {
+        margin-left: 150px;
+    }
+
+    .items-babyhealth .span3 {
+        margin-left: 113px;
+    }
+
+    .items-babyhealth .span4 {
+        margin-left: 101px;
+    }
+
+    .items-babyhealth .span5 {
+        margin-left: 107px;
+    }
+
+    .items-babyhealth .span6 {
+        margin-left: 114px;
+    }
+
+    .no-product-label {
+        display: inline-block;
+        height: 60px;
+        width: 80%;
+        transform: translateX(380px);
+        background-color: red;
+    }
+
+    .no-product-label p {
+        transform: translateX(35%) translateY(40%);
+        color: white;
+    }
+
+    .topratedproducts p {
+        transform: translateX(10%) translateY(806%);
+    }
+
+    .fullcontainer {
+        height: 50vh;
+        width: 100%;
+        min-width: 120px;
+        background-color: aqua;
+        transform: translateY(40%);
+    }
+
+    .fullcontainer1 {
+        background-color: green;
+        height: 113px;
+        min-width: 90px;
+    }
+
+    .product {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+
+    .product img {
+        width: 80px;
+        max-width: 100%;
+        height: 80px;
+        transform: translateY(215px) translateX(1px)
+    }
+
+    .details {
+        min-width: 200px;
+        transform: translateY(215px) translateX(7px)
+    }
+
+    .details h3 {
+        font-size: 16px;
+        margin-bottom: 0px;
+    }
+
+    .price {
+        margin-top: 0px;
+    }
+
+    .old {
+        text-decoration: line-through;
+        color: gray;
+        font-size: 14px;
+    }
+
+    .price .new {
+        font-weight: bold;
+        font-size: 16px;
+    }
+
+    footer {
+        transform: translateY(407px);
+    }
+    @media screen and (max-width:1000px) {
+   
+ .no-product-label {
+        transform: translateX(0px);
+        width: 100%;
+    }
+    .sidebar-babyhealth{
+        display: none;
+    }
+</style>
+
+<body>
+
+    <div class="navbar">
+        <div class="firstnav">
+            <p>Health first,always: <span style="color: red;">
+                    PINE PHARMACY</span></p>
+        </div>
+        <div class="secondnav">
+            <div class="img"></div>
+            <input class="search" type="search" placeholder="Search...">
+            <div class="options">
+                <a href="svg1.html"><svg class="a1" width="20px" height="15px" viewBox="0 0 16 16"
+                        xmlns="http://www.w3.org/2000/svg" version="1.1" fill="none" stroke="#000000"
+                        stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                        <circle cx="8" cy="6" r="3.25" />
+                        <path d="m2.75 14.25c0-2.5 2-5 5.25-5s5.25 2.5 5.25 5" />
+                    </svg></a>
+                <a href="svg2.html"><svg class="a2" width="20px" height="15px" viewBox="0 0 15 15" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M5 3.5C5 2.11929 6.11929 1 7.5 1C8.88071 1 10 2.11929 10 3.5V4H11V3.5C11 1.567 9.433 0 7.5 0C5.567 0 4 1.567 4 3.5V4H5V3.5Z"
+                            fill="#000000" />
+                        <path
+                            d="M1.90432 6.33435C1.98872 5.5747 2.63082 5 3.39514 5H11.6051C12.3694 5 13.0115 5.5747 13.0959 6.33435L13.8737 13.3344C13.9724 14.2229 13.2769 15 12.3828 15H2.61737C1.72335 15 1.02781 14.2229 1.12654 13.3344L1.90432 6.33435Z"
+                            fill="#000000" />
+                    </svg></a>
+            </div>
+        </div>
+        <div class="thirdnav">
+            <nav class="navbar1">
+                <ul class="menu">
+                    <li class="a"> <a href="home.html">Home</a></li>
+                    <li> <a href="babyhealth.html">Baby Health</a></li>
+                    <li> <a href="hair.html">Hair</a></li>
+                    <li> <a href="makeup.html">Make Up</a></li>
+                    <li> <a href="medicines.html">Medicines</a></li>
+                    <li> <a href="skincar.html">Skin Care</a></li>
+                    <li> <a href="wellness.html">Wellness</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div class="container7">
+        <h1>Category: Hair</h1>
+        <p>Home / Hair</p>
+    </div>
+    <div class="no-product-label">
+        <p>No products were found Matching your selection</p>
+
+    </div>
+    <div class="sidebar-babyhealth">
+        <div class="searchbar">
+            <input type="search" class="searchsidebar" placeholder="search">
+        </div>
+        <div class="product-categories">
+            <p>Product Categories</p>
+        </div>
+        <div class="items-babyhealth">
+            <ul>
+                <li><a href="babyhealth.html">Baby Health</a> <span class="span1">(0)</span></li>
+                <li><a href="hair.html">Hair</a><span class="span2">(0)</span></li>
+                <li><a href="makeup.html">Make Up</a><span class="span3">(0)</span></li>
+                <li><a href="medicines.html">Medicines</a><span class="span4">(0)</span></li>
+                <li><a href="skincar.html">Skin Care</a><span class="span5">(0)</span></li>
+                <li><a href="wellness.html">wellness</a><span class="span6">(0)</span></li>
+            </ul>
+        </div>
+        <div class="topratedproducts">
+            <p>Top rated Products</p>
+            <div class="products">
+                <div class="product">
+                    <img src="Panadol_500mg_200_Tablets_800x.webp" alt="panadol">
+                    <div class="details">
+                        <h3>Panadol (500mg) 200 Tablets</h3>
+                        <span class="old">Rs 40.00</span>
+                        <span class="new">Rs 36.00</span>
+
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="CLOMID_50MG_TAB__1-300x185.webp" alt="panadol">
+                    <div class="details">
+                        <h3>clomid (50mg) 10 Tablets</h3>
+                        <span class="old">Rs 629.00</span>
+                        <span class="new">Rs 561.00</span>
+
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="NIMS_100MG_TAB__1-300x185.webp" alt="panadol">
+                    <div class="details">
+                        <h3>Nims (100mg) 30 Tablets</h3>
+                        <span class="old">Rs 125.10</span>
+                        <span class="new">Rs 112.59</span>
+
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="DISPRIN_300MG_TAB_600S__1.webp" alt="panadol">
+                    <div class="details">
+                        <h3>Disprin (300mg) 600s</h3>
+                        <span class="old">Rs 32.00</span>
+                        <span class="new">Rs 24.00</span>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer1">
+            <h1>LifeCare <br>Pharmacy</h1>
+            <p>Providing 100% authentic medicines <br> and expert healthcare advice you <br> can trust. Your health is
+                our
+                priority at <br> <b>lifeCare Pharmacy</b></p>
+        </div>
+        <div class="copyright">Copyright © 2026 PINE PHARMACY</div>
+    </footer>
+</body>
+
+</html>
